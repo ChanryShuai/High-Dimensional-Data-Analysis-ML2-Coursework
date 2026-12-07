@@ -49,7 +49,3 @@ This repository contains Python implementations for homework assignments in **IS
     - `scripts/question2.py`: Monte Carlo phase-transition experiments for $\ell_1$ sparse recovery across Gaussian, DCT, and Toeplitz sensing matrices.
     - `scripts/question3.py`: From-scratch SVT and PFBS algorithms for noiseless and noisy low-rank matrix completion.
     - `scripts/question4.py`: From-scratch Robust PCA (ALM/ADMM) for low-rank background and sparse foreground separation.
-
-## Academic Integrity Note
-
-Course assignment prompts, course-provided datasets, written reports/PDFs, generated figures, and exam materials are intentionally excluded from this repository.
