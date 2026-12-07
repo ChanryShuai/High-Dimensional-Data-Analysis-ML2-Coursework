@@ -1,0 +1,38 @@
+# Exams (excluded completely)
+Exam_1/
+
+# PDFs (textbooks, course prompts, reports, and plots)
+*.pdf
+
+# LaTeX sources and build artifacts
+*.tex
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.synctex(busy)
+
+# Images, plots, and generated outputs
+*.png
+*.jpg
+*.jpeg
+output/
+outputs/
+handwritten_answers/
+
+# Course datasets and binary caches
+data/
+*.csv
+*.mat
+*.npz
+
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS metadata and QuickLook previews
+.DS_Store
+*.qlpreview/
