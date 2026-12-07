@@ -1,4 +1,4 @@
-# High Dimensional Data Analytics (ISYE 6525 / ML2) Coursework
+# High Dimensional Data Analytics
 
 This repository contains Python implementations **High Dimensional Data Analytics / Machine Learning II**.
 
