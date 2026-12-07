@@ -1,6 +1,6 @@
 # High Dimensional Data Analytics (ISYE 6525 / ML2) Coursework
 
-This repository contains Python implementations for homework assignments in **ISYE 6525: High Dimensional Data Analytics / Machine Learning 2** at Georgia Tech.
+This repository contains Python implementations **High Dimensional Data Analytics / Machine Learning II**.
 
 ## Coursework Index
 
